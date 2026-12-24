@@ -1,0 +1,19 @@
+{
+  "_meta": {
+    "name": "English"
+  },
+  "screen": {
+    "no_player": "Choose the speaker's media player in the editor",
+    "no_presets": "No presets in the player's source list",
+    "empty": "Empty",
+    "off": "Off",
+    "ready": "Ready",
+    "paused": "Paused"
+  },
+  "app": {
+    "name": "ST Reborn presets",
+    "summary": "The preset keys of a Bose SoundTouch running ST Reborn, with power, volume and play or pause.",
+    "tile_name": "Presets",
+    "tile_example": "Radio Brocken · Playing · 40 %"
+  }
+}

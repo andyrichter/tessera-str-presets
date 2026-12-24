@@ -1,0 +1,19 @@
+{
+  "_meta": {
+    "name": "Deutsch"
+  },
+  "screen": {
+    "no_player": "Im Editor den Media Player der Box wählen",
+    "no_presets": "Keine Presets in der Quellenliste des Players",
+    "empty": "Leer",
+    "off": "Aus",
+    "ready": "Bereit",
+    "paused": "Pausiert"
+  },
+  "app": {
+    "name": "ST Reborn Presets",
+    "summary": "Die Preset-Tasten einer Bose SoundTouch mit ST Reborn, mit Ein/Aus, Lautstärke und Start/Pause.",
+    "tile_name": "Presets",
+    "tile_example": "Radio Brocken · Läuft · 40 %"
+  }
+}

@@ -1,0 +1,38 @@
+# The manifest: who made the plugin, what it may do, and what the Tessera app shows. It holds no code and no words:
+# every name, label and hint below is a key into translations/<language>.json, part "app" (docs/MANIFEST.md).
+id: str_presets
+version: 0.2.0
+# 0.26 for ui::card_color (the colour the soft keys are mixed from), the same as the Radio plugin.
+api: "0.26"
+icon: radio
+maintainer: your-github-name
+license: MIT
+stage: beta
+topics: [media]
+requires:
+  esphome: 2026.6.2
+boards: any
+flash_kb: 4
+
+permissions:
+  # The keys call these on the speaker's media player (the ST Reborn integration).
+  home_assistant_actions: [media_player.select_source, media_player.turn_on, media_player.turn_off,
+                           media_player.media_play, media_player.media_pause, media_player.volume_up,
+                           media_player.volume_down]
+
+tiles:
+  # The preset keys of a Bose SoundTouch with ST Reborn, with power, volume and play/pause under them. The keys carry
+  # the names of the presets from the player's source list ("1: Name"), a tap plays one. One tile per speaker.
+  - id: presets
+    name: tile_name
+    icon: radio
+    sizes: { min: 1x1, max: 4x4 }
+    # Six keys of a block and two labels, five control keys, three labels over them, and the twelve source names.
+    memory: 4500
+    # The ST Reborn media player of the speaker.
+    domains: [media_player]
+    attributes: [source, source_list, media_title, volume_level]
+    # Only players that have a source list are offered in the inspector.
+    has_attributes: [source_list]
+    example: tile_example
+    preview: { title: "{name}", value: "{source}" }

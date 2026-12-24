@@ -1,0 +1,14 @@
+# What tools/preview.py shows: the tile on every kind of screen (docs/PREVIEW.md). Never put a secret here.
+tiles:
+  - tile: presets
+    name: Presets
+    sizes: [3x3, 2x2, 4x4, 1x1]
+    entity: media_player.st20_wg
+states:
+  media_player.st20_wg:
+    state: playing
+    attributes:
+      source: "4: Radio Brocken"
+      media_title: Radio Brocken
+      volume_level: 0.4
+      source_list: ["1: My saxophone love", "2: Daily Mix 1", "3: noch ma hörn", "4: Radio Brocken", "5: radio SAW - 90er", "6: RADIO BOB! BOBs Alternative Rock", AUX IN, Bluetooth]
