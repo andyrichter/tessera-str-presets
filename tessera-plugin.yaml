@@ -1,11 +1,11 @@
 # The manifest: who made the plugin, what it may do, and what the Tessera app shows. It holds no code and no words:
 # every name, label and hint below is a key into translations/<language>.json, part "app" (docs/MANIFEST.md).
 id: str_presets
-version: 0.2.0
+version: 0.3.0
 # 0.26 for ui::card_color (the colour the soft keys are mixed from), the same as the Radio plugin.
 api: "0.26"
 icon: radio
-maintainer: your-github-name
+maintainer: andyrichter
 license: MIT
 stage: beta
 topics: [media]
@@ -26,9 +26,9 @@ tiles:
   - id: presets
     name: tile_name
     icon: radio
-    sizes: { min: 1x1, max: 4x4 }
-    # Six keys of a block and two labels, five control keys, three labels over them, and the twelve source names.
-    memory: 4500
+    sizes: { min: 1x1, max: 9x9 }
+    # Up to twelve keys of three blocks and two labels, five control keys, three labels over them, and the twelve source names.
+    memory: 7000
     # The ST Reborn media player of the speaker.
     domains: [media_player]
     attributes: [source, source_list, media_title, volume_level]
