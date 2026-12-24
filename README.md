@@ -15,8 +15,11 @@ It is the Radio plugin's idea, with the speaker's own presets instead of a list 
 ## What is on the tile
 
 - Over the keys: the preset that plays, what it plays and the volume.
-- Six preset keys. The one that plays is lit.
+- The preset keys, with the number of the preset in a tab in the corner and its name beside or under it, in up to two
+  lines. The key of the preset that plays is lit.
 - Under them: power, quieter, play or pause, louder, and a key that switches between presets 1-6 and 7-12.
+- On a wide, high tile (a 10-inch screen, from about 4x4 cells up) all twelve presets show at once, and the key that
+  switches the page is left out.
 - A smaller tile drops the two lines on top first, then the row at the bottom.
 
 ## Good to know
@@ -25,6 +28,8 @@ It is the Radio plugin's idea, with the speaker's own presets instead of a list 
   A preset that is not set on the speaker shows as Empty.
 - A tap on a key calls `media_player.select_source` with that entry; the row at the bottom calls the player's
   `turn_on`, `turn_off`, `volume_up`, `volume_down`, `media_play` and `media_pause`.
+- Tried on a 4-inch screen with a SoundTouch 20. Please report what looks wrong on other screens.
+- It needs a Tessera with plugin API 0.26 or newer.
 
 ## A hobby project
 
