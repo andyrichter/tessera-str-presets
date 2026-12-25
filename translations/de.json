@@ -8,12 +8,24 @@
     "empty": "Leer",
     "off": "Aus",
     "ready": "Bereit",
-    "paused": "Pausiert"
+    "paused": "Pausiert",
+    "starting": "Startet …"
   },
   "app": {
     "name": "ST Reborn Presets",
     "summary": "Die Preset-Tasten einer Bose SoundTouch mit ST Reborn, mit Ein/Aus, Lautstärke und Start/Pause.",
     "tile_name": "Presets",
-    "tile_example": "Radio Brocken · Läuft · 40 %"
+    "tile_example": "Radio Brocken · Läuft · 40 %",
+    "tab_color": "Farbe der Nummernfelder",
+    "tab_color_hint": "Das Feld in der Ecke jeder Preset-Taste. „Jedes Preset“ gibt jeder Taste eine eigene Farbe.",
+    "lit_color": "Farbe der laufenden Taste",
+    "lit_color_hint": "Die Taste des Presets, das gerade läuft, und die Ein/Aus-Taste, solange die Box an ist.",
+    "hue_accent": "Akzent des Displays",
+    "hue_green": "Grün",
+    "hue_amber": "Bernstein",
+    "hue_blue": "Blau",
+    "hue_purple": "Violett",
+    "hue_red": "Rot",
+    "hue_each": "Jedes Preset eigene Farbe"
   }
 }

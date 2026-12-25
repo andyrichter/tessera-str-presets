@@ -8,12 +8,24 @@
     "empty": "Empty",
     "off": "Off",
     "ready": "Ready",
-    "paused": "Paused"
+    "paused": "Paused",
+    "starting": "Starting …"
   },
   "app": {
     "name": "ST Reborn presets",
     "summary": "The preset keys of a Bose SoundTouch running ST Reborn, with power, volume and play or pause.",
     "tile_name": "Presets",
-    "tile_example": "Radio Brocken · Playing · 40 %"
+    "tile_example": "Radio Brocken · Playing · 40 %",
+    "tab_color": "Colour of the number tabs",
+    "tab_color_hint": "The tab in the corner of every preset key. \"Each preset\" gives every key its own colour.",
+    "lit_color": "Colour of the key that plays",
+    "lit_color_hint": "The key of the preset that plays, and the power key while the speaker is on.",
+    "hue_accent": "Accent of the screen",
+    "hue_green": "Green",
+    "hue_amber": "Amber",
+    "hue_blue": "Blue",
+    "hue_purple": "Purple",
+    "hue_red": "Red",
+    "hue_each": "Each preset its own"
   }
 }

@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.4.0
+- A key answers at once: it lights under the finger, and a preset or the power key shows what was asked for ("Starting …")
+  until Home Assistant says the speaker agrees. The ST Reborn player asks a speaker in standby only once a minute, so
+  the tile used to show "Off" for up to a minute after a key on a sleeping speaker.
+- A few seconds after a command Home Assistant is asked to read the speaker again (`homeassistant.update_entity`).
+- Two settings for colour: the number tabs (one colour of the look, or a colour for each preset) and the key that plays.
+- Needs Tessera plugin API 0.31 (the keys that light when pressed).
+- Marked as developed with AI help (`attributes: [ai-developed]`).
+
 ## 0.3.0
 - The number of a preset sits in a tab in the top left corner of its key, and the name can take two lines.
 - On a wide, high tile (the 10-inch screens) all twelve presets show at once, and the key that switches the page is left out.

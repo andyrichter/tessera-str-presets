@@ -1,13 +1,14 @@
 # The manifest: who made the plugin, what it may do, and what the Tessera app shows. It holds no code and no words:
 # every name, label and hint below is a key into translations/<language>.json, part "app" (docs/MANIFEST.md).
 id: str_presets
-version: 0.3.0
-# 0.26 for ui::card_color (the colour the soft keys are mixed from), the same as the Radio plugin.
-api: "0.26"
+version: 0.4.0
+# 0.31 for ui::takes_taps on a tile (a key that lights when pressed); 0.26 was enough for ui::card_color.
+api: "0.31"
 icon: radio
 maintainer: andyrichter
 license: MIT
 stage: beta
+attributes: [ai-developed]
 topics: [media]
 requires:
   esphome: 2026.6.2
@@ -18,7 +19,7 @@ permissions:
   # The keys call these on the speaker's media player (the ST Reborn integration).
   home_assistant_actions: [media_player.select_source, media_player.turn_on, media_player.turn_off,
                            media_player.media_play, media_player.media_pause, media_player.volume_up,
-                           media_player.volume_down]
+                           media_player.volume_down, homeassistant.update_entity]
 
 tiles:
   # The preset keys of a Bose SoundTouch with ST Reborn, with power, volume and play/pause under them. The keys carry
@@ -36,3 +37,13 @@ tiles:
     has_attributes: [source_list]
     example: tile_example
     preview: { title: "{name}", value: "{source}" }
+    options:
+      - { id: tab_color, kind: choice, default: accent, label: tab_color, hint: tab_color_hint,
+          choices: [{ value: accent, label: hue_accent }, { value: green, label: hue_green },
+                    { value: amber, label: hue_amber }, { value: blue, label: hue_blue },
+                    { value: purple, label: hue_purple }, { value: red, label: hue_red },
+                    { value: each, label: hue_each }] }
+      - { id: lit_color, kind: choice, default: accent, label: lit_color, hint: lit_color_hint,
+          choices: [{ value: accent, label: hue_accent }, { value: green, label: hue_green },
+                    { value: amber, label: hue_amber }, { value: blue, label: hue_blue },
+                    { value: purple, label: hue_purple }, { value: red, label: hue_red }] }
