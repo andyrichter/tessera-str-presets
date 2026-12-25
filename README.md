@@ -4,6 +4,14 @@ The six preset keys of a Bose SoundTouch speaker running [ST Reborn](https://st-
 screen. The keys carry the names of the presets as ST Reborn has them, a tap plays one, and the one that plays is lit.
 It is the Radio plugin's idea, with the speaker's own presets instead of a list of stations.
 
+![ST Reborn presets on a small square screen](store.png)
+
+On a wide screen (about 10 inches) all twelve presets fit on one tile:
+
+![All twelve presets on one tile, each in its own colour](docs/screenshot-12-presets.png)
+
+*The pictures are drawings that follow the tile's layout, not photos of a screen. The speaker and station names in them are examples.*
+
 ## Set up
 
 1. In Home Assistant, set up the **ST Reborn** integration ([streborn-homeassistant](https://github.com/JRpersonal/streborn-homeassistant)),
