@@ -48,7 +48,7 @@ On a wide screen (about 10 inches) all twelve presets fit on one tile:
   (`homeassistant.update_entity`), so the real state follows within seconds. If it still says Off after half a minute
   while the speaker plays, look at the player's state in Home Assistant (Developer tools, States): then the speaker
   itself reports standby.
-- Tried on a 4-inch screen with a SoundTouch 20. Please report what looks wrong on other screens.
+- Tested on a Guition 4-inch screen and a Guition 10.1-inch screen, with a SoundTouch 20. Other screens are untested; if something looks wrong on yours, an issue with a photo is welcome.
 - It needs a Tessera with plugin API 0.31 or newer.
 
 ## Credits
