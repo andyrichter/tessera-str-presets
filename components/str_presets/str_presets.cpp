@@ -158,7 +158,13 @@ class PresetsTile : public tessera::Tile {
     paint();
   }
 
-  void on_theme() override { paint(); }
+  void on_theme() override {
+    // The lines over the keys and the note keep the colour they were made with, so they get the new look's here.
+    if (name_) ui::set_color(name_, theme::INK);
+    if (sub_) ui::set_color(sub_, theme::MUTED);
+    if (note_) ui::set_color(note_, theme::MUTED);
+    paint();
+  }
 
   // Once a second: what was asked for stops being shown when the player does not agree for too long, and a few seconds
   // after a command Home Assistant is asked to read the speaker again.
