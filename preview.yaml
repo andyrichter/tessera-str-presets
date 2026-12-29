@@ -2,7 +2,7 @@
 tiles:
   - tile: presets
     name: Presets
-    sizes: [3x3, 2x2, 4x4, 1x1]
+    sizes: [full]   # one tile over the whole page, so store.png shows the plugin as it is used
     entity: media_player.st20_wg
 states:
   media_player.st20_wg:
@@ -11,4 +11,5 @@ states:
       source: "4: Radio Brocken"
       media_title: Radio Brocken
       volume_level: 0.4
-      source_list: ["1: My saxophone love", "2: Daily Mix 1", "3: noch ma hörn", "4: Radio Brocken", "5: radio SAW - 90er", "6: RADIO BOB! BOBs Alternative Rock", AUX IN, Bluetooth]
+      source_list: ["1: My saxophone love", "2: Daily Mix 1", "3: noch ma hörn", "4: Radio Brocken", "5: radio SAW - 90er", "6: RADIO BOB! BOBs Alternative Rock",
+                    "7: Jazz Radio", "8: Klassik 24", "9: MDR Sputnik", "10: Antenne Bayern", "11: Deep House", "12: Nachrichten", AUX IN, Bluetooth]

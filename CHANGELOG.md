@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.4.1
+- Fixed: when the screen changed between light and dark, the two lines over the keys kept their old colour, so the title
+  could not be read on a dark screen.
+- New picture for the Plugins page: `store.png` is now rendered by the real firmware on Tessera's plugin bench and is no
+  longer a drawing. The README says which picture is which.
+- `preview.yaml` shows one tile over the whole page, with all twelve presets.
+
 ## 0.4.0
 - A key answers at once: it lights under the finger, and a preset or the power key shows what was asked for ("Starting …")
   until Home Assistant says the speaker agrees. The ST Reborn player asks a speaker in standby only once a minute, so
